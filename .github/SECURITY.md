@@ -8,7 +8,7 @@ If you believe you have found a security vulnerability in any FARFETCH-owned rep
 
 ⚠ **Please do not report security vulnerabilities through public GitHub issues.** ⚠
 
-Instead, either through [GitHub security vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability) or send an email to [opensource@farfetch.com](mailto:opensource@farfetch.com).
+Instead, please report either through [GitHub security vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability) or by sending an email to [opensource@farfetch.com](mailto:opensource@farfetch.com).
 
 Please include as much information as you can provide to help us better understand the nature and scope of the possible issue.
 
